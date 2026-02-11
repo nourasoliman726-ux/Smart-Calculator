@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="mode-bar">
+            <span class="memory-indicator" id="memIndicator">M</span>
+            <div class="mode-toggle">
+                <button class="mode-btn active" id="degBtn" onclick="setMode('deg')">DEG</button>
+                <button class="mode-btn" id="radBtn" onclick="setMode('rad')">RAD</button>
+            </div>
+        </div>
+
+        <div class="display">
+            <div class="history" id="history"></div>
+            <div class="expression" id="expression"></div>
+            <div class="result" id="result">0</div>
+        </div>
+
+        <div class="buttons" id="btnBasic">
+        
+            <button class="btn-clear" onclick="clearAll()">AC</button>
+            <button class="btn-function" onclick="toggleSign()">±</button>
+            <button class="btn-function" onclick="inputPercent()">%</button>
+            <button class="btn-operator" onclick="inputOperator('÷')">÷</button>
+
+            <button class="btn-function" onclick="inputFunction('sin(')">sin</button>
+            <button class="btn-function" onclick="inputFunction('cos(')">cos</button>
+            <button class="btn-function" onclick="inputFunction('tan(')">tan</button>
+            <button class="btn-operator" onclick="inputOperator('×')">×</button>
+
+     
+            <button class="btn-function" onclick="inputFunction('√(')">√</button>
+            <button class="btn-function" onclick="inputParen('(')">(</button>
+            <button class="btn-function" onclick="inputParen(')')">)</button>
+            <button class="btn-operator" onclick="inputOperator('−')">−</button>
+
+  
+            <button class="btn-number" onclick="inputNumber('7')">7</button>
+            <button class="btn-number" onclick="inputNumber('8')">8</button>
+            <button class="btn-number" onclick="inputNumber('9')">9</button>
+            <button class="btn-operator" onclick="inputOperator('+')">+</button>
+
+            <button class="btn-number" onclick="inputNumber('4')">4</button>
+            <button class="btn-number" onclick="inputNumber('5')">5</button>
+            <button class="btn-number" onclick="inputNumber('6')">6</button>
+            <button class="btn-function" onclick="inputPower()">x<sup>y</sup></button>
+
+        
+            <button class="btn-number" onclick="inputNumber('1')">1</button>
+            <button class="btn-number" onclick="inputNumber('2')">2</button>
+            <button class="btn-number" onclick="inputNumber('3')">3</button>
+            <button class="btn-function" onclick="backspace()">⌫</button>
+
+   
+            <button class="btn-number span-2" onclick="inputNumber('0')">0</button>
+            <button class="btn-number" onclick="inputDecimal()">.</button>
+            <button class="btn-equals" onclick="calculate()">=</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
